@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Clínica Dental Sonrisa Perfecta</title>
+
+<style>
+
+body{
+font-family: Arial, sans-serif;
+margin:0;
+background:#f4f9ff;
+color:#333;
+}
+
+header{
+background:#0a6ebd;
+color:white;
+padding:30px;
+text-align:center;
+}
+
+nav{
+background:#084c8d;
+padding:12px;
+text-align:center;
+}
+
+nav a{
+color:white;
+margin:0 15px;
+text-decoration:none;
+font-weight:bold;
+}
+
+.hero{
+background:#e6f2ff;
+padding:60px;
+text-align:center;
+}
+
+.hero h1{
+font-size:40px;
+}
+
+.btn{
+background:#0a6ebd;
+color:white;
+padding:12px 25px;
+text-decoration:none;
+border-radius:5px;
+}
+
+section{
+padding:50px;
+max-width:1100px;
+margin:auto;
+}
+
+.servicios{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:25px;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:10px;
+box-shadow:0 4px 15px rgba(0,0,0,0.1);
+}
+
+.galeria{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:15px;
+}
+
+.galeria img{
+width:100%;
+border-radius:10px;
+}
+
+form{
+display:grid;
+gap:10px;
+max-width:500px;
+}
+
+input,textarea{
+padding:10px;
+border-radius:5px;
+border:1px solid #ccc;
+}
+
+button{
+background:#0a6ebd;
+color:white;
+border:none;
+padding:12px;
+border-radius:5px;
+}
+
+footer{
+background:#084c8d;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:40px;
+}
+
+/* WhatsApp button */
+
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25d366;
+color:white;
+font-size:22px;
+padding:15px 18px;
+border-radius:50%;
+text-decoration:none;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Clínica Dental Sonrisa Perfecta</h1>
+<p>Especialistas en tu salud dental</p>
+</header>
+
+<nav>
+<a href="#inicio">Inicio</a>
+<a href="#servicios">Servicios</a>
+<a href="#galeria">Galería</a>
+<a href="#contacto">Contacto</a>
+</nav>
+
+<div class="hero" id="inicio">
+<h1>Cuida tu sonrisa</h1>
+<p>Tratamientos dentales profesionales con tecnología moderna</p>
+<a class="btn" href="#contacto">Agendar Cita</a>
+</div>
+
+<section id="servicios">
+
+<h2>Servicios</h2>
+
+<div class="servicios">
+
+<div class="card">
+<h3>Limpieza Dental</h3>
+<p>Eliminamos placa y cuidamos tu salud bucal.</p>
+</div>
+
+<div class="card">
+<h3>Blanqueamiento</h3>
+<p>Logra una sonrisa más blanca y brillante.</p>
+</div>
+
+<div class="card">
+<h3>Ortodoncia</h3>
+<p>Alineación y corrección de dientes.</p>
+</div>
+
+<div class="card">
+<h3>Implantes Dentales</h3>
+<p>Reemplazo seguro y duradero de dientes.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="galeria">
+
+<h2>Antes y Después</h2>
+
+<div class="galeria">
+
+<img src="https://images.unsplash.com/photo-1588776814546-daab30f310ce">
+<img src="https://images.unsplash.com/photo-1606813902779-3d10d4c40f2e">
+<img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09">
+
+</div>
+
+</section>
+
+<section id="contacto">
+
+<h2>Agendar Cita</h2>
+
+<form>
+
+<input type="text" placeholder="Nombre">
+
+<input type="email" placeholder="Correo">
+
+<input type="tel" placeholder="Teléfono">
+
+<textarea placeholder="Mensaje"></textarea>
+
+<button>Enviar</button>
+
+</form>
+
+<br>
+
+<h3>Ubicación</h3>
+
+<iframe 
+src="https://maps.google.com/maps?q=clinica%20dental&t=&z=13&ie=UTF8&iwloc=&output=embed"
+width="100%" height="300" style="border:0;">
+</iframe>
+
+</section>
+
+<footer>
+
+<p>© 2026 Clínica Dental Sonrisa Perfecta</p>
+
+</footer>
+
+<a class="whatsapp" href="https://wa.me/50400000000">💬</a>
+
+</body>
+</html>
